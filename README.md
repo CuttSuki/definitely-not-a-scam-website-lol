@@ -1,7 +1,8 @@
 # definitely-not-a-scam-website-lol
 
-A self-contained static demo with no build step, dependencies, login forms, or
-data collection.
+A self-contained static awareness demo with no build step or dependencies.
+The login form is fictional: use only made-up details. Its inputs are cleared
+on submission and reset, and are not sent or stored by the site.
 
 ## Run locally
 

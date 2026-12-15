@@ -38,11 +38,26 @@
             Your suspiciously easy reward is only one definitely-safe click away.
           </p>
 
-          <button class="claim-button" id="claimButton" type="button">
-            <span>CLAIM 10,000 FREE ROBUX</span>
-            <span class="button-arrow" aria-hidden="true">→</span>
-          </button>
-
+          <p class="demo-notice" id="demoNotice">
+            This offer is not legitimate. This is a demo; do not enter real
+            account details.
+          </p>
+          <form id="claimForm" autocomplete="off" aria-describedby="demoNotice">
+            <div class="login-fields">
+              <label>
+                Demo username
+                <input id="demoUsername" type="text" autocomplete="off" placeholder="Fictional username" />
+              </label>
+              <label>
+                Demo password
+                <input id="demoPassword" type="password" autocomplete="new-password" placeholder="Fictional password" />
+              </label>
+            </div>
+            <button class="claim-button" id="claimButton" type="submit">
+              <span>CLAIM 10,000 FREE ROBUX</span>
+              <span class="button-arrow" aria-hidden="true">→</span>
+            </button>
+          </form>
         </div>
       </section>
 

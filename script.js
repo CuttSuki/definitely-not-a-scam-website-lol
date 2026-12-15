@@ -1,4 +1,5 @@
 const claimButton = document.querySelector("#claimButton");
+const claimForm = document.querySelector("#claimForm");
 const resetButton = document.querySelector("#resetButton");
 const scamPopup = document.querySelector("#scamPopup");
 
@@ -27,7 +28,9 @@ function cycleBackgroundColor() {
   document.body.style.backgroundColor = pickRandomColor();
 }
 
-function startChaos() {
+function startChaos(event) {
+  event.preventDefault();
+  claimForm.reset();
   window.clearInterval(colorInterval);
   document.body.classList.add("chaos-active");
   scamPopup.classList.add("is-visible");
@@ -44,8 +47,9 @@ function resetPage() {
   document.body.style.removeProperty("background-color");
   scamPopup.classList.remove("is-visible");
   scamPopup.setAttribute("aria-hidden", "true");
+  claimForm.reset();
   claimButton.focus();
 }
 
-claimButton.addEventListener("click", startChaos);
+claimForm.addEventListener("submit", startChaos);
 resetButton.addEventListener("click", resetPage);
